@@ -9,7 +9,8 @@ html, body {
     height: 100%;
     font-family: 'Tahoma', 'Verdana', 'Arial', 'CERN-www Web', sans-serif;
     text-align: center;
-    background-color: linear-gradient(black, blue);
+    background: #040008;
+    background: linear-gradient(180deg, rgba(4, 0, 8, 1) 0%, rgba(22, 9, 55, 1) 100%);
     background-size: auto 960px;
     background-attachment: fixed;
     background-position: center top;
